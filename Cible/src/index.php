@@ -1,6 +1,9 @@
 <?php
-$variable = "Malone";
-echo "<h1> " . $variable . "</h1>";
+session_start();
+if($_COOKIE["pseudo"]){
+    echo "<h1> " . $_COOKIE['pseudo'] . "</h1>";
+}
+
 
 
 ?>

@@ -1,5 +1,6 @@
 <?php
 require 'bdd.php';
+session_start();
 
 /**
  * Il y a 3 Vulnérabilité dans cette page de connexion : 
@@ -22,7 +23,12 @@ if (isset($_POST["utilisateur"]) and isset($_POST["password"])) {
         $requete = $bdd->query($sql);
         $user = $requete->fetch(PDO::FETCH_ASSOC);
         if ($user) {
-            setcookie("role", "user", time() + 3600);
+            if($user['role_user'] == 'admin'){
+                setcookie("role", "admin", time() + 3600);
+            } else {
+                setcookie("role", "user", time() + 3600);
+            }
+            setcookie("pseudo", $user['pseudo'], time() + 3600);
             $message = "Connexion réussie ! Bienvenue, " . $user['pseudo'];
             header("Location: index.php");
         } else {
