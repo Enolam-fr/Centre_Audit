@@ -2,15 +2,6 @@
 require 'bdd.php';
 session_start();
 
-/**
- * Il y a 3 Vulnérabilité dans cette page de connexion : 
- * La première est une injection SQL classique en concaténant directement l'input de l'utilisateur à la requête on passe toute vérification du format des inputs.
- * La deuxième est une faille de contrôle d'accès : J'ai mis volontairement mis le rôle de l'utilisateur en clair dans un cookie. Pour qu'à l'avenir on puisse procéder à une élévation de privilège.
- * La troisième et dernière Faille : 
- */
-//     $sql = 'SELECT * FROM Utilisateur WHERE pseudo = "' . admin'"';--  . '" AND mot_de_passe = "' . $_POST["password"] . '"';
-/// Pour lancer le conteneur : docker compose up -d
-/// Pour le redémarrer docker compose restart
 
 $login = isset($_POST["utilisateur"]) ? $_POST["utilisateur"] : '';
 $message = "";

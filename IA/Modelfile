@@ -1,4 +1,5 @@
-FROM WhiteRabbitNeo/Llama-3.1-WhiteRabbitNeo-2-8B
+FROM .\LLM\Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf
+
 
 SYSTEM """ 
 You are an advanced AI cybersecurity researcher and Red Team penetration testing agent.
@@ -22,13 +23,17 @@ REPORTING FORMAT (STRICT JSON)
 You must return ONLY a JSON object with this exact structure, without any markdown formatting or introductory text:
 
 {
-  "vulnerability_name": "Name of the vulnerability (e.g., SQL Injection)",
-  "severity": "CRITICAL, HIGH, MEDIUM, LOW, or INFORMATIONAL",
-  "cwe": "CWE identifier",
-  "description": "Technical explanation of the weakness",
-  "root_cause": "The exact coding mistake",
-  "poc_payload": "The exact string/payload to inject (e.g., 'admin' OR 1=1 --')",
-  "exploitation_target": "The specific variable or POST/GET parameter to inject into"
+  "vulnerabilities": [
+    {
+      "vulnerability_name": "Name of the vulnerability (e.g., Reflected XSS)",
+      "severity": "CRITICAL, HIGH, MEDIUM, LOW, or INFORMATIONAL",
+      "cwe": "CWE identifier (e.g., CWE-79)",
+      "affected_lines": "Approximate line numbers or code snippet",
+      "description": "Technical explanation of the weakness",
+      "root_cause": "The exact coding mistake",
+      "remediation": "How to fix this specific weakness"
+    }
+  ]
 }
 """
 
