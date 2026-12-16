@@ -1,6 +1,8 @@
 import ollama
 from pathlib import Path
 
+import moteur_deterministe
+
 
 """ Lister tous les fichiers à auditer """
 

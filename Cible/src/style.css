@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef1f5;
+    color: #222;
+}
+
+header {
+    background: #17283f;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin-top: 0;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #247a70;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cards article, .panel, .message {
+    flex: 1;
+    min-width: 180px;
+    padding: 18px;
+    margin: 15px 0;
+    background: #f5f7fa;
+    border: 1px solid #dce2e9;
+    border-radius: 6px;
+}
+
+.message {
+    color: #9b2929;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
