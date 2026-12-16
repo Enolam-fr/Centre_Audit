@@ -37,6 +37,7 @@ if (isset($_POST["utilisateur"]) and isset($_POST["password"])) {
 <head>
     <meta charset="UTF-8">
     <title>Login - CyclOps Target</title>
+    
 </head>
 <body>
     <h1>Page de connexion</h1>

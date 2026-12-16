@@ -7,7 +7,7 @@ if (!isset($_COOKIE["pseudo"])) {
     exit;
 }
 
-// Le rôle est vérifié à partir du cookie du navigateur.
+
 if ($_COOKIE["role"] != "admin") {
     die("Accès réservé aux administrateurs.");
 }
@@ -20,7 +20,7 @@ $utilisateurs = $bdd->query("SELECT id, pseudo, email, role_user FROM Utilisateu
 <head>
     <meta charset="UTF-8">
     <title>Administration</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
